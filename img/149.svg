@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="#f6efe6"/>
+<rect x="132" y="40" width="8" height="90" rx="3" fill="#2b4a6b" transform="rotate(-8 136 130)"/>
+<rect x="150" y="30" width="7" height="100" rx="3" fill="#333"/>
+<rect x="166" y="50" width="9" height="80" rx="3" fill="#b5462e" transform="rotate(7 170 130)"/>
+<path d="M100,110 L100,240 A50,14 0 0 0 200,240 L200,110" fill="#c8955c" stroke="#6b4423" stroke-width="2"/>
+<ellipse cx="150" cy="110" rx="50" ry="14" fill="#8b5a2b" stroke="#6b4423" stroke-width="2"/>
+<line x1="186" y1="118" x2="186" y2="248" stroke="#6b4423" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="180" y1="118" x2="180" y2="250" stroke="#6b4423" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M100,236 A50,14 0 0 0 200,236" fill="none" stroke="#6b4423" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="150" y="285" text-anchor="middle" font-size="14" fill="#8a7a6d" font-family="sans-serif">イメージ（写真なし）</text></svg>
